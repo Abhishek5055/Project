@@ -1,0 +1,29 @@
+IndustryManagementSystem/
+├── src/
+│   ├── com/ims/util/
+│   │   └── DBConnection.java
+│   ├── com/ims/model/
+│   │   ├── User.java
+│   │   ├── Industry.java
+│   │   ├── Department.java
+│   │   ├── Employee.java
+│   │   └── Project.java
+│   ├── com/ims/dao/
+│   │   ├── UserDAO.java
+│   │   └── IndustryDAO.java
+│   └── com/ims/controller/
+│       ├── AuthServlet.java
+│       └── IndustryServlet.java
+├── WebContent/ (or src/main/webapp/)
+│   ├── META-INF/
+│   ├── WEB-INF/
+│   │   ├── lib/
+│   │   │   ├── mysql-connector-java.jar
+│   │   │   └── jstl-1.2.jar
+│   │   └── web.xml
+│   ├── css/
+│   │   └── style.css
+│   ├── login.jsp
+│   ├── register.jsp
+│   ├── dashboard.jsp
+│   └── industry.jsp
